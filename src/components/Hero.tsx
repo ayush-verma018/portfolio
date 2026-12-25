@@ -116,7 +116,9 @@ export default function Hero() {
               <span className="profile-card-status">01 / 01</span>
             </div>
 
-            <div className="profile-avatar">AV</div>
+            <div className="profile-avatar">
+              <img src="/beach_ayush.jpeg" alt="Ayush Verma" />
+            </div>
 
             <h2>Ayush Verma</h2>
             <p className="profile-role">Full Stack Software Engineer</p>

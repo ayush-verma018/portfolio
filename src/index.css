@@ -1857,3 +1857,24 @@ button {
     width: 100%;
   }
 }
+
+.profile-avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 25px auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ed;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
