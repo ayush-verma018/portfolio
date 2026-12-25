@@ -1,75 +1,122 @@
-# React + TypeScript + Vite
+# Ayush Verma --- Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website showcasing my experience, selected
+projects, technical skills, academic achievements, and leadership
+activities.
+https://portfolio-ayush-ruby-two.vercel.app/#
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Add the deployed URL here once the Vercel deployment is complete.
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Responsive portfolio layout
+- Hero section with profile image and resume download
+- About section
+- Professional experience
+- Selected projects
+- Technical skills
+- Academic achievements and leadership activities
+- Contact links to GitHub and LinkedIn
+- Subtle entrance animations using Framer Motion
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+portfolio/
+├── public/
+│   ├── beach_ayush.jpeg
+│   └── Resume.pdf
+├── src/
+│   ├── components/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+The exact structure may evolve as the portfolio is updated.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Prerequisites
 
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ayush-verma018/portfolio.git
+cd portfolio
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
+
+## Available Scripts
+
+Command Description
+
+---
+
+`npm run dev` Starts the local development server
+`npm run build` Builds the production application
+`npm run preview` Previews the production build locally
+`npm run lint` Runs ESLint, if configured in the project
+
+## Personalization
+
+To update the portfolio content:
+
+- Edit the relevant components in `src/components/`.
+- Place the profile image in `public/` and update its path in the Hero
+  component.
+- Place the resume PDF in `public/` and update the download link if
+  its filename changes.
+- Update GitHub, LinkedIn, and email links with the appropriate
+  profile details.
+
+## Deployment
+
+This project can be deployed on [Vercel](https://vercel.com/).
+
+For a standard Vite deployment, use:
+
+- **Framework preset:** Vite
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+- **Install command:** `npm install`
+
+Connect the GitHub repository to Vercel to enable automatic deployments
+when changes are pushed to the configured branch.
+
+---
+
+Designed and developed by Ayush Verma.
