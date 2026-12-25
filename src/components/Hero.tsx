@@ -11,38 +11,66 @@ const technologies = [
   "AWS",
 ];
 
+const textVariants = {
+  hidden: { opacity: 0, y: 18 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.55,
+      ease: "easeOut" as const,
+    },
+  },
+};
+
 export default function Hero() {
   return (
     <section id="home" className="hero">
       <div className="hero-container">
         <motion.div
           className="hero-content"
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
+          initial="hidden"
+          animate="visible"
+          transition={{
+            staggerChildren: 0.12,
+            delayChildren: 0.1,
+          }}
         >
-          <div className="availability">
-            <span className="availability-dot" />
+          <motion.div variants={textVariants} className="availability">
+            <motion.span
+              className="availability-dot"
+              animate={{
+                scale: [1, 1.2, 1],
+                opacity: [1, 0.7, 1],
+              }}
+              transition={{
+                duration: 2,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+            />
             Software Engineer at Deloitte India
-          </div>
+          </motion.div>
 
-          <p className="hero-greeting">Hello, I'm Ayush Verma.</p>
+          <motion.p variants={textVariants} className="hero-greeting">
+            Hello, I'm Ayush Verma.
+          </motion.p>
 
-          <h1 className="hero-heading">
+          <motion.h1 variants={textVariants} className="hero-heading">
             Building
             <br />
             meaningful
             <br />
             <span>digital products.</span>
-          </h1>
+          </motion.h1>
 
-          <p className="hero-description">
-            I build scalable web applications, intelligent developer tools and
-            automation solutions. I enjoy solving complex engineering problems
-            and turning ideas into practical products.
-          </p>
+          <motion.p variants={textVariants} className="hero-description">
+            I build scalable web applications, intuitive user interfaces and
+            developer tools. I enjoy solving complex engineering problems and
+            turning ideas into practical products.
+          </motion.p>
 
-          <div className="hero-actions">
+          <motion.div variants={textVariants} className="hero-actions">
             <a href="#projects" className="primary-button">
               Explore my work <ArrowRight size={17} />
             </a>
@@ -50,9 +78,9 @@ export default function Hero() {
             <a href="/resume.pdf" download className="secondary-button">
               <Download size={17} /> Download CV
             </a>
-          </div>
+          </motion.div>
 
-          <div className="hero-socials">
+          <motion.div variants={textVariants} className="hero-socials">
             <a
               href="https://github.com/ayush-verma018"
               target="_blank"
@@ -68,14 +96,18 @@ export default function Hero() {
             >
               LinkedIn ↗
             </a>
-          </div>
+          </motion.div>
         </motion.div>
 
         <motion.div
           className="hero-visual"
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.7, delay: 0.15 }}
+          initial={{ opacity: 0, x: 30, scale: 0.97 }}
+          animate={{ opacity: 1, x: 0, scale: 1 }}
+          transition={{
+            duration: 0.75,
+            delay: 0.35,
+            ease: "easeOut",
+          }}
         >
           <div className="profile-card">
             <div className="profile-card-header">
