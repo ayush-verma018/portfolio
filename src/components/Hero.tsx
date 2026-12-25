@@ -75,7 +75,7 @@ export default function Hero() {
               Explore my work <ArrowRight size={17} />
             </a>
 
-            <a href="/resume.pdf" download className="secondary-button">
+            <a href="/Resume.pdf" download className="secondary-button">
               <Download size={17} /> Download CV
             </a>
           </motion.div>
